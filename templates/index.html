@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Login Flask</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="login-card">
+        <h2>Form Login</h2>
+        <form action="{{ url_for('login') }}" method="POST">
+            <div class="form-group">
+                <label for="nm">Enter Name</label>
+                <input type="text" id="nm" name="nm" placeholder="Masukkan nama Anda..." required>
+            </div>
+            <input type="submit" value="Submit" class="btn-submit">
+        </form>
+    </div>
+</body>
+</html>
